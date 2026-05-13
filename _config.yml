@@ -1,0 +1,12 @@
+title: Wheel of Fortune for Jira
+description: Legal documentation and policies for the Wheel of Fortune Atlassian Forge app
+theme: jekyll-theme-cayman
+
+show_downloads: false
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+permalink: pretty
